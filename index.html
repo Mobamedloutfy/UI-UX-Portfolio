@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Loutfy | Senior UI/UX Designer</title>
+  <link rel="icon" type="image/svg+xml" href="my-logo.svg">
+  <meta name="description"
+    content="Mohamed Loutfy is a creative UI/UX Designer crafting beautiful digital experiences that blend aesthetics with functionality." />
+  <meta name="keywords" content="UI/UX Designer, Mohamed Loutfy, Portfolio, Design, User Interface, User Experience" />
+  <meta property="og:title" content="Mohamed Loutfy — UI/UX Designer" />
+  <meta property="og:description" content="Creative UI/UX Designer crafting beautiful digital experiences." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Preloader / Splash Screen -->
+  <div id="preloader" class="preloader">
+    <img src="my-logo.svg" alt="Mohamed Loutfy Logo" class="preloader-logo" />
+  </div>
+
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="my-logo.svg" alt="Mohamed Loutfy Logo" class="nav-logo-img" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-text="Home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+        <li><a href="#work" class="nav-link" data-text="Work">Work</a></li>
+        <li><a href="#skills" class="nav-link" data-text="Skills">Skills</a></li>
+        <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 5H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 12H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 19H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 6L6.00081 17.9992M17.9992 18L6 6.00085" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for full time or freelance work
+      </div>
+      <h1 class="hero-title">
+        <span class="title-white">Smart interfaces</span>
+        <span class="title-accent">for human experiences</span>
+      </h1>
+      <p class="hero-subtitle">
+        I'm <strong>Mohamed Loutfy</strong>, a UI/UX Designer who transforms complex ideas into elegant, intuitive
+        interfaces that users love.
+      </p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="Mohamed_Loutfy_UIUX_Resume.pdf" download="Mohamed_Loutfy_CV.pdf" target="_blank" rel="noopener"
+          class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download CV</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Done</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo-wrapper" id="heroCard">
+        <div class="hero-photo-glow"></div>
+        <div class="hero-photo-frame">
+          <img src="mohamedloutfy.png" alt="Mohamed Loutfy — UI/UX Designer" class="hero-photo" />
+        </div>
+        <div class="hero-photo-badge badge-top">
+          <span class="badge-icon">✦</span>
+          <span>UI / UX Designer</span>
+        </div>
+        <div class="hero-photo-badge badge-bottom">
+          <span class="badge-icon">📍</span>
+          <span>Alexandria, Egypt</span>
+        </div>
+      </div>
+
+      <div class="hero-social">
+        <div class="social-links">
+          <a href="https://www.behance.net/mohamedloutfyyy" class="social-link" aria-label="Behance" target="_blank"
+            rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+              <g transform="translate(4,4) scale(2.7 2.7)">
+                <path
+                  d="M 58.938 41.512 c -1.498 0 -2.655 0.431 -3.476 1.278 c -0.827 0.845 -1.342 1.995 -1.553 3.45 h 10.04 v 0 c -0.109 -1.549 -0.626 -2.721 -1.557 -3.522 C 61.468 41.915 60.314 41.512 58.938 41.512 z" />
+                <path
+                  d="M 37.047 40.939 c 0.842 -0.513 1.262 -1.425 1.262 -2.735 c 0 -1.447 -0.556 -2.408 -1.671 -2.87 c -0.958 -0.321 -2.185 -0.487 -3.672 -0.487 h -5.79 v 6.863 h 6.583 C 35.111 41.71 36.205 41.453 37.047 40.939 z" />
+                <path
+                  d="M 36.964 47.388 c -0.737 -0.341 -1.777 -0.515 -3.111 -0.527 h -6.678 v 8.291 h 6.574 c 1.351 0 2.396 -0.177 3.151 -0.546 c 1.361 -0.678 2.043 -1.969 2.043 -3.885 C 38.943 49.105 38.282 47.988 36.964 47.388 z" />
+                <path
+                  d="M 45 0 C 20.147 0 0 20.147 0 45 c 0 24.853 20.147 45 45 45 s 45 -20.147 45 -45 C 90 20.147 69.853 0 45 0 Z M 52.625 30.735 h 12.529 v 3.112 h -0.001 H 52.625 V 30.735 Z M 44.115 56.129 c -0.589 0.968 -1.321 1.785 -2.201 2.444 c -0.99 0.761 -2.163 1.283 -3.511 1.562 c -1.352 0.279 -2.816 0.42 -4.393 0.42 H 20 V 29.445 h 15.025 c 3.787 0.062 6.472 1.159 8.058 3.314 c 0.951 1.322 1.423 2.907 1.423 4.751 c 0 1.902 -0.477 3.424 -1.438 4.58 c -0.534 0.648 -1.324 1.238 -2.369 1.77 c 1.583 0.579 2.784 1.492 3.587 2.748 c 0.808 1.252 1.212 2.772 1.212 4.557 C 45.497 53.011 45.042 54.667 44.115 56.129 Z M 69.994 50.084 H 53.769 c 0.089 2.24 0.863 3.806 2.329 4.702 c 0.884 0.562 1.956 0.837 3.212 0.837 c 1.324 0 2.403 -0.335 3.233 -1.023 c 0.453 -0.365 0.852 -0.879 1.197 -1.529 h 5.947 c -0.156 1.323 -0.872 2.664 -2.159 4.028 c -1.994 2.167 -4.79 3.253 -8.381 3.253 c -2.967 0 -5.581 -0.916 -7.85 -2.742 c -2.262 -1.832 -3.398 -4.804 -3.398 -8.927 c 0 -3.866 1.02 -6.825 3.066 -8.885 c 2.054 -2.064 4.705 -3.091 7.972 -3.091 c 1.937 0 3.683 0.346 5.24 1.042 c 1.553 0.697 2.836 1.793 3.847 3.3 c 0.915 1.327 1.503 2.862 1.777 4.609 C 69.953 46.677 70.022 48.154 69.994 50.084 Z" />
+              </g>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/mohamed-loutfy/" class="social-link" aria-label="LinkedIn"
+            target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor">
+              <path
+                d="M 20.485 29.151 c 4.74 0 7.691 -3.121 7.691 -7.021 c -0.088 -3.988 -2.95 -7.022 -7.601 -7.022 c -4.65 0 -7.69 3.034 -7.69 7.022 c 0 3.9 2.95 7.021 7.512 7.021 H 20.485 L 20.485 29.151 z" />
+              <path d="M 27.282 75.339 v -40.64 H 13.688 v 40.64 H 27.282 z" />
+              <path
+                d="M 34.804 75.339 h 13.594 V 52.644 c 0 -1.215 0.088 -2.428 0.447 -3.296 c 0.983 -2.427 3.219 -4.94 6.975 -4.94 c 4.919 0 6.887 3.727 6.887 9.19 v 21.741 h 13.592 V 52.037 c 0 -12.483 -6.706 -18.291 -15.65 -18.291 c -7.333 0 -10.553 4.073 -12.342 6.847 h 0.091 v -5.894 H 34.804 C 34.982 38.513 34.804 75.339 34.804 75.339 L 34.804 75.339 z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/201207875769" class="social-link" aria-label="WhatsApp" target="_blank"
+            rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+              <g transform="translate(4,4) scale(2.7 2.7)">
+                <path
+                  d="M 3.188 90 c -0.791 0 -1.562 -0.313 -2.133 -0.891 c -0.754 -0.762 -1.044 -1.868 -0.761 -2.902 l 5.583 -20.384 c -3.491 -6.472 -5.333 -13.754 -5.34 -21.146 c 0 -0.019 0 -0.038 0 -0.057 C 0.546 20.017 20.571 0 45.175 0 C 57.109 0.005 68.322 4.653 76.75 13.086 c 8.428 8.436 13.066 19.647 13.063 31.57 c -0.011 24.605 -20.034 44.623 -44.637 44.623 c -7.056 -0.002 -14.036 -1.683 -20.283 -4.869 L 3.948 89.902 C 3.697 89.968 3.441 90 3.188 90 z M 25.26 78.213 c 0.498 0 0.992 0.124 1.436 0.366 c 5.636 3.073 12.02 4.698 18.462 4.7 c 21.313 0 38.646 -17.327 38.654 -38.625 c 0.004 -10.32 -4.012 -20.025 -11.307 -27.327 C 65.211 10.027 55.505 6.004 45.174 6 C 23.896 6 6.573 23.298 6.537 44.571 c 0 0.018 0 0.035 0 0.053 c -0.002 6.784 1.781 13.461 5.156 19.309 c 0.401 0.694 0.507 1.52 0.295 2.293 L 7.454 82.78 l 17.046 -4.47 C 24.75 78.245 25.005 78.213 25.26 78.213 z" />
+                <path
+                  d="M 34.769 27.22 c -0.779 -1.733 -1.6 -1.767 -2.341 -1.798 c -0.607 -0.026 -1.301 -0.024 -1.994 -0.024 c -0.694 0 -1.821 0.26 -2.774 1.301 c -0.954 1.041 -3.642 3.558 -3.642 8.676 c 0 5.119 3.729 10.065 4.248 10.76 c 0.52 0.694 7.198 11.534 17.771 15.703 c 8.789 3.466 10.577 2.776 12.485 2.603 c 1.907 -0.173 6.155 -2.516 7.022 -4.945 c 0.867 -2.429 0.867 -4.511 0.607 -4.946 c -0.26 -0.434 -0.954 -0.694 -1.994 -1.214 c -1.041 -0.52 -6.155 -3.037 -7.109 -3.385 c -0.954 -0.347 -1.648 -0.52 -2.341 0.522 c -0.694 1.04 -2.686 3.383 -3.293 4.077 c -0.607 0.695 -1.214 0.782 -2.254 0.262 c -1.041 -0.522 -4.392 -1.62 -8.367 -5.163 c -3.093 -2.758 -5.181 -6.163 -5.788 -7.205 c -0.607 -1.04 -0.065 -1.604 0.457 -2.123 c 0.467 -0.466 1.041 -1.215 1.561 -1.822 c 0.519 -0.608 0.692 -1.041 1.039 -1.735 c 0.347 -0.694 0.174 -1.302 -0.086 -1.822 C 37.715 34.422 35.693 29.277 34.769 27.22" />
+              </g>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="visual-card float-card float-card-1">
+        <div class="float-icon">🎨</div>
+        <div class="float-info">
+          <strong>Design System</strong>
+          <span>Components Library</span>
+        </div>
+      </div>
+      <div class="visual-card float-card float-card-2">
+        <div class="float-icon">✨</div>
+        <div class="float-info">
+          <strong>UX Research</strong>
+          <span>User-Centered Design</span>
+        </div>
+      </div>
+      <div class="visual-card float-card float-card-3">
+        <div class="float-icon">🚀</div>
+        <div class="float-info">
+          <strong>Prototyping</strong>
+          <span>Interactive Wireframes</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Designing <span class="gradient-text">Beyond</span> Pixels</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-wrapper">
+            <div class="about-img-bg"></div>
+            <div class="about-photo-container">
+              <div class="about-avatar-ring ring-1"></div>
+              <div class="about-avatar-ring ring-2"></div>
+              <div class="about-photo-frame">
+                <img src="mohamedloutfyyy.png" alt="Mohamed Loutfy" class="about-photo" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="about-text">
+            Hey there! I'm <strong>Mohamed Loutfy</strong>, a passionate UI/UX designer with over 2 years of experience
+            creating digital products that people actually enjoy using.
+          </p>
+          <p class="about-text">
+            My design philosophy centers around <em>empathy-driven design</em> — understanding users deeply and
+            translating those insights into experiences that feel natural, beautiful, and purposeful.
+          </p>
+          <p class="about-text">
+            From mobile apps to web platforms, I craft every pixel with intention, ensuring that aesthetics and
+            functionality work in perfect harmony.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Adobe XD</span>
+            <span class="tag">Prototyping</span>
+            <span class="tag">User Research</span>
+            <span class="tag">Design Systems</span>
+            <span class="tag">Interaction Design</span>
+          </div>
+          <a href="#contact" class="btn btn-primary">
+            <span>Get In Touch</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <div class="work-card" data-category="web" onclick="openProjectModal('shatabni')">
+          <div class="work-card-img">
+            <div class="work-card-gradient" style="--g1:#4652EE;--g2:#4652EE;"></div>
+            <img src="project-7/intro.png" alt="Shatabni Construction Solution" class="work-img" />
+          </div>
+          <div class="work-card-info">
+            <div class="work-card-meta">
+              <span class="work-tag">Web & Mobile App</span>
+              <span class="work-year">April 2026</span>
+            </div>
+            <h3 class="work-card-title">Shatabni</h3>
+            <p class="work-card-desc">A comprehensive multi-platform solution designed to bridge the gap between office owners, design engineers, site supervisors, and clients.</p>
+            <div class="work-card-tools">
+              <span>Construction SaaS</span><span>Project Tracking</span><span>UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="web" onclick="openProjectModal('doctorSaas')">
+          <div class="work-card-img">
+            <div class="work-card-gradient" style="--g1:#4652EE;--g2:#4652EE;"></div>
+            <img src="project-5/intro.jpg" alt="Doctor SaaS Medical Software" class="work-img" />
+          </div>
+          <div class="work-card-info">
+            <div class="work-card-meta">
+              <span class="work-tag">Web Design</span>
+              <span class="work-year">Jan 2026</span>
+            </div>
+            <h3 class="work-card-title">Doctor SaaS</h3>
+            <p class="work-card-desc">Doctor SaaS is a premium, all-in-one medical management suite designed to modernize clinical workflows.</p>
+            <div class="work-card-tools">
+              <span>Design Figma</span><span>Doctor Appointment</span><span>SaaS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="web" onclick="openProjectModal('streamCo')">
+          <div class="work-card-img">
+            <div class="work-card-gradient" style="--g1:var(--accent);--g2:var(--accent);"></div>
+            <img src="project-3/intro-1.jpg" alt="Stream.co" class="work-img" />
+          </div>
+          <div class="work-card-info">
+            <div class="work-card-meta">
+              <span class="work-tag">Web Design</span>
+              <span class="work-year">Dec 2025</span>
+            </div>
+            <h3 class="work-card-title">Stream.co</h3>
+            <p class="work-card-desc">This project is a fully designed streaming web application focused on delivering a seamless and engaging user experience.</p>
+            <div class="work-card-tools">
+              <span>Figma</span><span>Web Design</span><span>Streaming</span><span>Gaming</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="mobile" onclick="openProjectModal('swiftRide')">
+          <div class="work-card-img">
+            <div class="work-card-gradient" style="--g1:#4652EE;--g2:#4652EE;"></div>
+            <img src="project-4/intro-1.png" alt="Swift Ride App" class="work-img" />
+          </div>
+          <div class="work-card-info">
+            <div class="work-card-meta">
+              <span class="work-tag">Mobile App</span>
+              <span class="work-year">Oct 2025</span>
+            </div>
+            <h3 class="work-card-title">Swift Ride App</h3>
+            <p class="work-card-desc">Swift Ride is a modern ride-hailing mobile application designed to provide users with a fast, convenient, and seamless transportation experience.</p>
+            <div class="work-card-tools">
+              <span>Figma</span><span>Mobile App</span><span>Ride-Hailing App</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="web" onclick="openProjectModal('figmaPlugin')">
+          <div class="work-card-img">
+            <div class="work-card-gradient" style="--g1:var(--accent);--g2:var(--accent);"></div>
+            <img src="figma-plugin/intro.jpg" alt="Figma Design Token Converter" class="work-img" />
+          </div>
+          <div class="work-card-info">
+            <div class="work-card-meta">
+              <span class="work-tag">Figma Plugin</span>
+              <span class="work-year">May 2025</span>
+            </div>
+            <h3 class="work-card-title">Token Converter</h3>
+            <p class="work-card-desc">The Design Token Converter is a custom Figma plugin developed to streamline the process of transforming design tokens into production-ready code.</p>
+            <div class="work-card-tools">
+              <span>Figma Plugin</span><span>Design Tokens</span><span>Automation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="mobile" onclick="openProjectModal('hipchat')">
+          <div class="work-card-img">
+            <div class="work-card-gradient" style="--g1:var(--accent);--g2:var(--accent);"></div>
+            <img src="project-2/coveer.jpg" alt="HipChat Cover" class="work-img" />
+          </div>
+          <div class="work-card-info">
+            <div class="work-card-meta">
+              <span class="work-tag">Mobile App</span>
+              <span class="work-year">April 2025</span>
+            </div>
+            <h3 class="work-card-title">HipChat</h3>
+            <p class="work-card-desc">HipChat is a modern mobile chat app designed to deliver a seamless messaging
+              experience through a clean interface and intuitive user flow.</p>
+            <div class="work-card-tools">
+              <span>Mobile App</span><span>Figma</span><span>Chat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="web" onclick="openProjectModal('soundcloud')">
+          <div class="work-card-img">
+            <div class="work-card-gradient" style="--g1:var(--accent);--g2:var(--accent);"></div>
+            <img src="project-1/cover.jpg" alt="SoundCloud Redesign" class="work-img" />
+          </div>
+          <div class="work-card-info">
+            <div class="work-card-meta">
+              <span class="work-tag">Web Design</span>
+              <span class="work-year">Feb 2025</span>
+            </div>
+            <h3 class="work-card-title">SoundCloud Redesign</h3>
+            <p class="work-card-desc">A comprehensive music platform bridging the gap between artists and listeners. It
+              offers an immersive streaming experience, enabling direct interaction with creators and seamless social
+              sharing within a vibrant musical community.</p>
+            <div class="work-card-tools">
+              <span>Figma</span><span>SoundCloud</span><span>Web Design</span>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Skills & Tools</span>
+        <h2 class="section-title">My <span class="gradient-text">Expertise</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon"
+            style="--icon-bg:rgba(70, 82, 238, 0.1);--icon-border:rgba(70, 82, 238, 0.25);--icon-shadow:rgba(70, 82, 238, 0.15);">
+            <img src="expertise/ui.svg" alt="UI Design" /></div>
+          <h3>UI Design</h3>
+          <p>Creating pixel-perfect, visually stunning interfaces with strong design systems.</p>
+          <div>
+            <div class="skill-bar-label">
+              <span>Proficiency</span><span><span class="skill-percent" data-target="95">0</span>%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="95"
+                style="--bar-glow:var(--accent-glow);"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"
+            style="--icon-bg:rgba(70, 82, 238, 0.1);--icon-border:rgba(70, 82, 238, 0.25);--icon-shadow:rgba(70, 82, 238, 0.15);">
+            <img src="expertise/ux-research.svg" alt="UX Research" /></div>
+          <h3>UX Research</h3>
+          <p>Deep user empathy through interviews, usability testing, and data analysis.</p>
+          <div>
+            <div class="skill-bar-label">
+              <span>Proficiency</span><span><span class="skill-percent" data-target="88">0</span>%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="88"
+                style="--bar-glow:var(--accent-glow);"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"
+            style="--icon-bg:rgba(70, 82, 238, 0.1);--icon-border:rgba(70, 82, 238, 0.25);--icon-shadow:rgba(70, 82, 238, 0.12);">
+            <img src="expertise/prototyping.svg" alt="Prototyping" /></div>
+          <h3>Prototyping</h3>
+          <p>Building interactive, high-fidelity prototypes that communicate ideas clearly.</p>
+          <div>
+            <div class="skill-bar-label">
+              <span>Proficiency</span><span><span class="skill-percent" data-target="92">0</span>%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="92"
+                style="--bar-gradient:linear-gradient(90deg,#4652EE,#8cffab);--bar-glow:rgba(70, 82, 238, 0.45);"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"
+            style="--icon-bg:rgba(70, 82, 238, 0.1);--icon-border:rgba(70, 82, 238, 0.25);--icon-shadow:rgba(70, 82, 238, 0.12);">
+            <img src="expertise/design-systems.svg" alt="Design Systems" /></div>
+          <h3>Design Systems</h3>
+          <p>Building scalable, consistent design languages for large-scale products.</p>
+          <div>
+            <div class="skill-bar-label">
+              <span>Proficiency</span><span><span class="skill-percent" data-target="90">0</span>%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"
+                style="--bar-glow:var(--accent-glow);"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"
+            style="--icon-bg:rgba(70, 82, 238, 0.1);--icon-border:rgba(70, 82, 238, 0.25);--icon-shadow:rgba(70, 82, 238, 0.12);">
+            <img src="expertise/motion-design.svg" alt="Motion Design" /></div>
+          <h3>Motion Design</h3>
+          <p>Creating fluid animations and micro-interactions that bring designs to life.</p>
+          <div>
+            <div class="skill-bar-label">
+              <span>Proficiency</span><span><span class="skill-percent" data-target="85">0</span>%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="85"
+                style="--bar-glow:var(--accent-glow);"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"
+            style="--icon-bg:rgba(70, 82, 238, 0.1);--icon-border:rgba(70, 82, 238, 0.25);--icon-shadow:rgba(70, 82, 238, 0.12);">
+            <img src="expertise/product-strategy.svg" alt="Product Strategy" /></div>
+          <h3>Product Strategy</h3>
+          <p>Aligning design goals with business objectives to create meaningful impact.</p>
+          <div>
+            <div class="skill-bar-label">
+              <span>Proficiency</span><span><span class="skill-percent" data-target="82">0</span>%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="82"
+                style="--bar-glow:var(--accent-glow);"></div>
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+
+      <!-- Tools -->
+      <div class="tools-section">
+        <h3 class="tools-title">Tools I Use</h3>
+        <div class="tools-bar-grid">
+
+          <!-- Figma -->
+          <div class="tool-bar-card">
+            <div class="tool-bar-header">
+              <div class="tool-bar-icon">
+                <img src="tools-icons/figma-icon.svg" alt="Figma" />
+              </div>
+              <span class="tool-bar-name">Figma</span>
+              <span class="tool-bar-percent"><span class="skill-percent" data-target="90">0</span>%</span>
+            </div>
+            <div class="tool-bar-track">
+              <div class="tool-bar-fill" data-width="90" style="--tool-color:#0ACF83;"></div>
+            </div>
+          </div>
+
+          <!-- Photoshop -->
+          <div class="tool-bar-card">
+            <div class="tool-bar-header">
+              <div class="tool-bar-icon">
+                <img src="tools-icons/adobe-photoshop-icon.svg" alt="Photoshop" />
+              </div>
+              <span class="tool-bar-name">Photoshop</span>
+              <span class="tool-bar-percent"><span class="skill-percent" data-target="80">0</span>%</span>
+            </div>
+            <div class="tool-bar-track">
+              <div class="tool-bar-fill" data-width="80" style="--tool-color:#31A8FF;"></div>
+            </div>
+          </div>
+
+          <!-- Illustrator -->
+          <div class="tool-bar-card">
+            <div class="tool-bar-header">
+              <div class="tool-bar-icon">
+                <img src="tools-icons/adobe-illustrator-icon.svg" alt="Illustrator" />
+              </div>
+              <span class="tool-bar-name">Illustrator</span>
+              <span class="tool-bar-percent"><span class="skill-percent" data-target="70">0</span>%</span>
+            </div>
+            <div class="tool-bar-track">
+              <div class="tool-bar-fill" data-width="70" style="--tool-color:#FF9A00;"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Create</span> Together</h2>
+        <p class="section-desc">Have a project in mind? I'd love to hear about it. Drop me a message and let's bring
+          your vision to life.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><img src="contact/sms.svg" alt="Email" /></div>
+            <div class="contact-detail">
+              <strong>Email</strong>
+              <span>mohamedloutfy787@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><img src="contact/location.svg" alt="Location" /></div>
+            <div class="contact-detail">
+              <strong>Location</strong>
+              <span>Alexandria, Egypt</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><img src="contact/clock-2.svg" alt="Response Time" /></div>
+            <div class="contact-detail">
+              <strong>Response Time</strong>
+              <span>Within 24 hours</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.behance.net/mohamedloutfyyy" class="social-link" aria-label="Behance" target="_blank"
+              rel="noopener noreferrer">
+              <!-- Behance Custom Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <g transform="translate(4,4) scale(2.7 2.7)">
+                  <path
+                    d="M 58.938 41.512 c -1.498 0 -2.655 0.431 -3.476 1.278 c -0.827 0.845 -1.342 1.995 -1.553 3.45 h 10.04 v 0 c -0.109 -1.549 -0.626 -2.721 -1.557 -3.522 C 61.468 41.915 60.314 41.512 58.938 41.512 z" />
+                  <path
+                    d="M 37.047 40.939 c 0.842 -0.513 1.262 -1.425 1.262 -2.735 c 0 -1.447 -0.556 -2.408 -1.671 -2.87 c -0.958 -0.321 -2.185 -0.487 -3.672 -0.487 h -5.79 v 6.863 h 6.583 C 35.111 41.71 36.205 41.453 37.047 40.939 z" />
+                  <path
+                    d="M 36.964 47.388 c -0.737 -0.341 -1.777 -0.515 -3.111 -0.527 h -6.678 v 8.291 h 6.574 c 1.351 0 2.396 -0.177 3.151 -0.546 c 1.361 -0.678 2.043 -1.969 2.043 -3.885 C 38.943 49.105 38.282 47.988 36.964 47.388 z" />
+                  <path
+                    d="M 45 0 C 20.147 0 0 20.147 0 45 c 0 24.853 20.147 45 45 45 s 45 -20.147 45 -45 C 90 20.147 69.853 0 45 0 Z M 52.625 30.735 h 12.529 v 3.112 h -0.001 H 52.625 V 30.735 Z M 44.115 56.129 c -0.589 0.968 -1.321 1.785 -2.201 2.444 c -0.99 0.761 -2.163 1.283 -3.511 1.562 c -1.352 0.279 -2.816 0.42 -4.393 0.42 H 20 V 29.445 h 15.025 c 3.787 0.062 6.472 1.159 8.058 3.314 c 0.951 1.322 1.423 2.907 1.423 4.751 c 0 1.902 -0.477 3.424 -1.438 4.58 c -0.534 0.648 -1.324 1.238 -2.369 1.77 c 1.583 0.579 2.784 1.492 3.587 2.748 c 0.808 1.252 1.212 2.772 1.212 4.557 C 45.497 53.011 45.042 54.667 44.115 56.129 Z M 69.994 50.084 H 53.769 c 0.089 2.24 0.863 3.806 2.329 4.702 c 0.884 0.562 1.956 0.837 3.212 0.837 c 1.324 0 2.403 -0.335 3.233 -1.023 c 0.453 -0.365 0.852 -0.879 1.197 -1.529 h 5.947 c -0.156 1.323 -0.872 2.664 -2.159 4.028 c -1.994 2.167 -4.79 3.253 -8.381 3.253 c -2.967 0 -5.581 -0.916 -7.85 -2.742 c -2.262 -1.832 -3.398 -4.804 -3.398 -8.927 c 0 -3.866 1.02 -6.825 3.066 -8.885 c 2.054 -2.064 4.705 -3.091 7.972 -3.091 c 1.937 0 3.683 0.346 5.24 1.042 c 1.553 0.697 2.836 1.793 3.847 3.3 c 0.915 1.327 1.503 2.862 1.777 4.609 C 69.953 46.677 70.022 48.154 69.994 50.084 Z" />
+                </g>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/mohamed-loutfy/" class="social-link" aria-label="LinkedIn"
+              target="_blank" rel="noopener noreferrer">
+              <!-- LinkedIn Custom Icon (Transparent style to match) -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor">
+                <path
+                  d="M 20.485 29.151 c 4.74 0 7.691 -3.121 7.691 -7.021 c -0.088 -3.988 -2.95 -7.022 -7.601 -7.022 c -4.65 0 -7.69 3.034 -7.69 7.022 c 0 3.9 2.95 7.021 7.512 7.021 H 20.485 L 20.485 29.151 z" />
+                <path d="M 27.282 75.339 v -40.64 H 13.688 v 40.64 H 27.282 z" />
+                <path
+                  d="M 34.804 75.339 h 13.594 V 52.644 c 0 -1.215 0.088 -2.428 0.447 -3.296 c 0.983 -2.427 3.219 -4.94 6.975 -4.94 c 4.919 0 6.887 3.727 6.887 9.19 v 21.741 h 13.592 V 52.037 c 0 -12.483 -6.706 -18.291 -15.65 -18.291 c -7.333 0 -10.553 4.073 -12.342 6.847 h 0.091 v -5.894 H 34.804 C 34.982 38.513 34.804 75.339 34.804 75.339 L 34.804 75.339 z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/201207875769" class="social-link" aria-label="WhatsApp" target="_blank"
+              rel="noopener noreferrer">
+              <!-- WhatsApp Custom Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor">
+                <g transform="translate(4,4) scale(2.7 2.7)">
+                  <path
+                    d="M 3.188 90 c -0.791 0 -1.562 -0.313 -2.133 -0.891 c -0.754 -0.762 -1.044 -1.868 -0.761 -2.902 l 5.583 -20.384 c -3.491 -6.472 -5.333 -13.754 -5.34 -21.146 c 0 -0.019 0 -0.038 0 -0.057 C 0.546 20.017 20.571 0 45.175 0 C 57.109 0.005 68.322 4.653 76.75 13.086 c 8.428 8.436 13.066 19.647 13.063 31.57 c -0.011 24.605 -20.034 44.623 -44.637 44.623 c -7.056 -0.002 -14.036 -1.683 -20.283 -4.869 L 3.948 89.902 C 3.697 89.968 3.441 90 3.188 90 z M 25.26 78.213 c 0.498 0 0.992 0.124 1.436 0.366 c 5.636 3.073 12.02 4.698 18.462 4.7 c 21.313 0 38.646 -17.327 38.654 -38.625 c 0.004 -10.32 -4.012 -20.025 -11.307 -27.327 C 65.211 10.027 55.505 6.004 45.174 6 C 23.896 6 6.573 23.298 6.537 44.571 c 0 0.018 0 0.035 0 0.053 c -0.002 6.784 1.781 13.461 5.156 19.309 c 0.401 0.694 0.507 1.52 0.295 2.293 L 7.454 82.78 l 17.046 -4.47 C 24.75 78.245 25.005 78.213 25.26 78.213 z" />
+                  <path
+                    d="M 34.769 27.22 c -0.779 -1.733 -1.6 -1.767 -2.341 -1.798 c -0.607 -0.026 -1.301 -0.024 -1.994 -0.024 c -0.694 0 -1.821 0.26 -2.774 1.301 c -0.954 1.041 -3.642 3.558 -3.642 8.676 c 0 5.119 3.729 10.065 4.248 10.76 c 0.52 0.694 7.198 11.534 17.771 15.703 c 8.789 3.466 10.577 2.776 12.485 2.603 c 1.907 -0.173 6.155 -2.516 7.022 -4.945 c 0.867 -2.429 0.867 -4.511 0.607 -4.946 c -0.26 -0.434 -0.954 -0.694 -1.994 -1.214 c -1.041 -0.52 -6.155 -3.037 -7.109 -3.385 c -0.954 -0.347 -1.648 -0.52 -2.341 0.522 c -0.694 1.04 -2.686 3.383 -3.293 4.077 c -0.607 0.695 -1.214 0.782 -2.254 0.262 c -1.041 -0.522 -4.392 -1.62 -8.367 -5.163 c -3.093 -2.758 -5.181 -6.163 -5.788 -7.205 c -0.607 -1.04 -0.065 -1.604 0.457 -2.123 c 0.467 -0.466 1.041 -1.215 1.561 -1.822 c 0.519 -0.608 0.692 -1.041 1.039 -1.735 c 0.347 -0.694 0.174 -1.302 -0.086 -1.822 C 37.715 34.422 35.693 29.277 34.769 27.22" />
+                </g>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST"
+          id="contactForm">
+          <!-- Web3Forms Configuration -->
+          <input type="hidden" name="access_key" value="d22c2a98-0c2b-4f16-ab48-e303346c4ac5">
+          <input type="hidden" name="from_name" value="Mohamed Loutfy Portfolio">
+          <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Mohamed Loutfy" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="mohamed@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="success-content">
+              <h4>Message Sent!</h4>
+              <p>Thanks for reaching out, Mohamed will get back to you soon.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="my-logo.svg" alt="Mohamed Loutfy Logo" class="footer-logo-img" />
+          <span class="footer-name">Mohamed Loutfy</span>
+        </div>
+        <p class="footer-tagline">Crafting beautiful digital experiences, one pixel at a time.</p>
+        <p class="footer-copy">&copy; 2024 Mohamed Loutfy. Designed with <img src="mohamedloutfyyy.png" alt="me" style="width: 20px; height: 20px; border-radius: 50%; vertical-align: middle; object-fit: cover; display: inline-block; margin: 0 2px;" /> and lots of coffee.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dynamic Project Modal -->
+  <div class="project-modal-backdrop" id="projectModal">
+    <button class="modal-close-btn" onclick="closeProjectModal()" aria-label="Close Modal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div class="project-modal-content">
+      <div class="modal-body-layout">
+        <div class="modal-images-col">
+          <!-- Dynamic Carousel Injected by JS -->
+        </div>
+        <div class="modal-info-col">
+          <div class="modal-info-sticky">
+            <span class="modal-tag" id="modalTag">Case Study</span>
+            <h2 class="modal-title" id="modalTitle">Project Title</h2>
+            <div class="modal-desc-heading">Description:</div>
+            <div class="modal-desc-wrapper">
+              <p class="modal-desc" id="modalDesc">Project description...</p>
+            </div>
+            <span class="see-more-btn" id="seeMoreBtn" onclick="toggleDesc()" style="display: none;">See more</span>
+            
+            <div id="modalLinkContainer" style="display: none; margin-bottom: 30px;">
+              <h4 style="font-size: 13px; font-weight: 600; margin-bottom: 12px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em;">Plugin Link</h4>
+              <a href="#" id="modalLink" target="_blank" style="color: #4652EE; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-size: 15px; border-bottom: 1px dashed rgba(70, 82, 238, 0.4); padding-bottom: 2px; transition: all 0.3s;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                View Plugin on Community
+              </a>
+            </div>
+
+            <div class="modal-hashtags" id="modalHashtags">
+              <!-- Dynamic hashtags injected here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
